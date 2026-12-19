@@ -17,7 +17,7 @@ A base contém 136.393 registros de janeiro a dezembro de 2025. Cada linha repre
 
 | Arquivo | Conteúdo |
 |---|---|
-| [MVP_Queimadas_Final_Revisado.ipynb](MVP_Queimadas_Final_Revisado.ipynb) | Notebook com diagnóstico, análise exploratória, pré-processamento, gráficos e conclusão. |
+| [MVP_Queimadas.ipynb](MVP_Queimadas.ipynb) | Notebook com diagnóstico, análise exploratória, pré-processamento, gráficos e conclusão. |
 | [focos_br_ref_2025.zip](focos_br_ref_2025.zip) | Arquivo anual com os registros usados na análise. |
 
 ## Como executar
